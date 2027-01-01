@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Our Solar System</title>
+</head>
+<body>
+   <header class="page-header">
+    <p>🪐</p>
+   </header>
+   <hr>
+   <main class="page-main">
+   <h1>Explore Our Solar System Through Data</h1>
+   <p>Take a closer look at the fascinating worlds that make up our solar system. Discover how far each planet is from the Sun, how large it is, and how many moons orbit around it.</p>
+   <p>
+    <a href="#facts">Explore Data</a>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="#contact">Contact Us</a>
+   </p>
+   <hr>
+   <section id="planetary data" class="planetary-section">
+    <h2>How Planetary Data Helps Us Understand Space</h2>
+    <p>Every planet has distinct characteristics that make it unique. By examining their distances from the Sun, diameters and number of moons, we can compare the planets and better appreciate the diversity of our solar system.</p>
+    <video src="solar-system.mp4" width="1300" controls autoplay muted loop>Your brower does not support the video element</video>
+   </section>
+   <hr>
+   <section id="planet comparison" class="comparison-section">
+    <h2>Visualizing The Differences Between Planets</h2>
+    <p>Each planet in our solar system has unique charactersitics. Visual comparison help higthlight how vastly different terrestial planets are from gas giants and ice giants.</p>
+    <figure>
+    <img src="solar system-comparison.jpeg" alt="Eight planets arranged in order from Mercury to Neptune" width="1000" height="500"> 
+    <figcaption>A visual comparison of the planets in our solar system.</figcaption>
+    </figure>
+   </section>
+   <hr>
+   <section id="facts" class="facts-section">
+    <h2>Planetary Facts at a Glance</h2>
+    <p>Below is a comparative table of major planets in our solar system. The data highlights key physical properties used by astronomers and researchers worldwide.</p>
+    <table border="1" cellpadding="10">
+        <caption><b>Data about the planet of our solar system (Planetary facts taken from Nasa)</b></caption>
+        <tr>
+            <th scope="col">Planent Group</th>
+            <th scope="col">Sub-group</th>
+            <th scope="col">Planets</th>
+            <th scope="col">Distance from Sun</th>
+            <th scope="col">Diameter</th>
+            <th scope="col">Number of Moons</th>
+        </tr>
+        <tr>
+            <th rowspan="4" colspan="2">Terrestrial Groups</th>
+            <th scope="row">Mercury</th>
+            <td>57.9 million km</td>
+            <td>4,879 km</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th scope="row">Venus</th>
+            <td>108.2 million km</td>
+            <td>12,104 km</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th scope="row">Earth</th>
+            <td>149.6 million km</td>
+            <td>12,742 km</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <th scope="row">Mars</th>
+            <td>227.9 million km</td>
+            <td>6,779 km</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <th rowspan="4">Jovian Planets</th>
+            <th rowspan="2">Gas Giants</th>
+            <th scope="row">Jupiter</th>
+            <td>778.6 million km</td>
+            <td>139,820 km</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <th scope="row">Saturn</th>
+            <td>1.43 billion km</td>
+            <td>116,460 km</td>
+            <td>146</td>
+        </tr>
+        <tr>
+            <th rowspan="2">Ice Giants</th>
+            <th scope="row">Uranus</th>
+            <td>2.87 billion km</td>
+            <td>50,724 km</td>
+            <td>28</td>
+        </tr>
+        <tr>
+            <th scope="row">Neptune</th>
+            <td>4.50 billion km</td>
+            <td>49,244 km</td>
+            <td>16</td>
+        </tr>
+        <tr>
+            <th colspan="2">Dwarf Planets</th>
+            <th scope="row">Pluto</th>
+            <td>5.91 billion km</td>
+            <td>2,377 km</td>
+            <td>5</td>
+        </tr>
+    </table>
+   </section>
+   <hr>
+   <section id="contact" class="contact-section">
+    <h2>Have Questions About Planetary Science?</h2>
+    <p>
+        Interested in learning more about space, astronomy, or how planetary data is collected and analyzed?<br>
+        Reach out and we'll get back to you.
+    </p>
+    <form action="#" method="post">
+        <div>
+
+        <p><label for="name">Full Name*</label></p>
+        <input type="text" id="name" name="name" minlength="10" maxlength="20" required>
+        <br><br>
+        <p><label for="email">Email Address*</label></p>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <p><label for="city">City*</label></p>
+        <select id="city" name="city" required>
+            <option value="">Select your area</option>
+            <option value="Apete">Apete</option>
+            <option value="Sango">Sango</option>
+            <option value="Eleyele">Eleyele</option>
+            <option value="Bodija">Bodija</option>
+            <option value="Ojoo">Ojoo</option>
+            <option value="Orogun">Orogun</option>
+            <option value="Mokola">Mokola</option>
+            <option value="Moniya">Moniya</option>
+            <option value="Apata">Apata</option>
+            <option value="Dugbe">Dugbe</option>
+        </select>
+        <br><br>
+        <p><label for="phone">Phone Number*</label></p>
+        <input type="tel" id="phone" name="phone" maxlength="11" required>
+        <br><br>
+       <p><label for="message">Message*</label></p>
+        <textarea id="message" name="message" rows="5" cols="40" maxlength="100" placeholder="Enter a message" required></textarea>
+        <p>100 characters</p>
+        <br><br>
+        <p>How should we contact you?</p>
+
+        <input type="radio" id="phone" name="contact-method" value="Phone" required>
+        <label for="phone">Phone</label>
+        &nbsp;&nbsp;&nbsp;
+        <input type="radio" id="email" name="contact-method" value="Email" required>
+        <label for="email">Email</label>
+        &nbsp;&nbsp;&nbsp;
+        <input type="radio" id="both" name="contact-method" value="Both" required>
+        <label for="both">Both</label>
+        <br><br>
+        <p>How did you hear aboust us?</p>
+
+        <input type="checkbox" id="friend" name="source" value="Friend" required>
+        <label for="friend">Friend</label>
+        &nbsp;&nbsp;&nbsp;
+        <input type="checkbox" id="ts-academy" name="source" value="Ts Academy" required>
+        <label for="ts-academy">Ts Academy</label>
+        &nbsp;&nbsp;&nbsp;
+        <input type="checkbox" id="others" name="source" value="Others" required>
+        <label for="others">Others</label>
+        <br><br>
+        <button type="submit">Submit</button>
+        </div>
+    </form>
+   </section>
+   </main>
+   <hr>
+   <footer class="page-footer">
+    <h2>About</h2>
+    <ul>
+        <li><a href="#">Planetary Facts</a></li>
+        &nbsp;&nbsp;
+        <li><a href="#">Gallery</a></li>
+        &nbsp;&nbsp;
+        <li><a href="#">World Records</a></li>
+        &nbsp;&nbsp;
+        <li><a href="#">Guides</a></li>
+    </ul>
+    <hr>
+    <p>
+        &copy; 2026 Odewumi Damilola.
+        &nbsp;&nbsp;Design by Damilola
+        &nbsp;&nbsp;All rights reserved
+    </p>
+    <p>
+        <a href="#">Privacy &amp; Policy</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="#">Terms &amp; Condition</a>  
+    </p>
+   </footer>
+</body>
+</html>
